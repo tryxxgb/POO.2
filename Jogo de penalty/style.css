@@ -4,6 +4,7 @@ body{
 
 h1{
     text-align: center;
+    font-size: 60px;
     color: rgb(247, 247, 247);
     font-family: times;
     margin: 1rem;
@@ -38,3 +39,4 @@ div.menu1,div.menu2{
     margin: 15px;
     color: yellow;
 }
+
